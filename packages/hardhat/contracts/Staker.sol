@@ -17,7 +17,7 @@ contract Staker {
     event Stake(address indexed sender, uint256 amount);
 
     // Deadline: 30 giây để test (có thể chỉnh lại 72 hours khi chạy thật)
-    uint256 public deadline = block.timestamp + 30 seconds;
+    uint256 public deadline = block.timestamp + 72 hours;
 
     // Biến trạng thái để cho phép rút tiền nếu không đạt ngưỡng
     bool public openForWithdraw = false;
